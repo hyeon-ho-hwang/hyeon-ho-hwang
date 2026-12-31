@@ -51,6 +51,7 @@ I am a Ph.D. candidate in the Integrated M.S.–Ph.D. Program in the Department 
 ### Links & Contact
 
 - **ORCID**: [https://orcid.org/0009-0006-3563-3782](https://orcid.org/0009-0006-3563-3782)
+- **Google Scholar**: [https://scholar.google.com/citations?user=uF0GfqIAAAAJ](https://scholar.google.com/citations?user=uF0GfqIAAAAJ)
 - **LinkedIn**: [https://www.linkedin.com/in/hyeon-ho-hwang](https://www.linkedin.com/in/hyeon-ho-hwang)
 - **Lab Website**: [Digital Healthcare Laboratory, Hanyang University](https://dhl.hanyang.ac.kr/)
 - **Email**: [his8678@gmail.com](mailto:his8678@gmail.com)
