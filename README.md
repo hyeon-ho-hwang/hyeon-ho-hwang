@@ -15,18 +15,30 @@ I am a Ph.D. candidate in the Integrated M.S.–Ph.D. Program in the Department 
 - **EEG Signal Processing & Modeling**: EEG Microstates · Functional Connectivity · Nonlinear EEG Analysis · Machine Learning
 - **Programming & Toolboxes**: `MATLAB` (`EEGLAB`, `FieldTrip`, `Brainstorm`) · `Python` (`scikit-learn`, `PyTorch`)
 
+### Open-Source Research Repositories
+
+| Repository | Publication | Methods & Focus | Stack |
+|---|---|---|---|
+| [eeg-entropy-mdd-bd](https://github.com/hyeon-ho-hwang/eeg-entropy-mdd-bd) | *CNS Spectrums* (2026) · [DOI](https://doi.org/10.1017/S1092852926100923) | Band-scale MSE, cross-sample entropy, wild-bootstrap ANCOVA, and nested CV (MDD vs. BD) | `MATLAB`, `Python` |
+| [eeg-stibs-bd2-conversion](https://github.com/hyeon-ho-hwang/eeg-stibs-bd2-conversion) | *Int. J. Bipolar Disord.* (2026) · [DOI](https://doi.org/10.1186/s40345-026-00448-4) | Spatiotemporal EEG analysis (STIBS/braSTIBS) and repeated nested CV for bipolar II conversion in MDD | `MATLAB`, `Python` |
+| [eeg-microstate-unbiased-pli-nbs](https://github.com/hyeon-ho-hwang/eeg-microstate-unbiased-pli-nbs) | *Eur. Arch. Psychiatry Clin. Neurosci.* (2027) · [DOI](https://doi.org/10.1007/s00406-026-02441-5) | Five-class resting-state EEG microstates, finite-sample-unbiased squared PLI, and permutation NBS (HC, MDD, BD, SZ) | `MATLAB` |
+| [eeg-gonogo-permutation-entropy](https://github.com/hyeon-ho-hwang/eeg-gonogo-permutation-entropy) | *Eur. Arch. Psychiatry Clin. Neurosci.* (2026) · [DOI](https://doi.org/10.1007/s00406-026-02217-x) | Task-evoked Go/No-Go multiscale permutation entropy and cluster-based permutation testing (SA vs. SI in MDD) | `MATLAB` |
+| [eeg-mfe-rp-sz-bd](https://github.com/hyeon-ho-hwang/eeg-mfe-rp-sz-bd) | *Translational Psychiatry* (2025) · [DOI](https://doi.org/10.1038/s41398-025-03354-y) | Multiscale fuzzy entropy, regional relative power, sinusoidal simulation, and nested LOOCV Fisher-SVM (SZ vs. BD) | `MATLAB`, `Python` |
+
+> All repositories provide research implementations and synthetic verification examples only; no clinical or participant data are distributed.
+
 ### Selected First-Author Publications
 
 1. **Machine learning-based differentiation of schizophrenia and bipolar disorder using multiscale fuzzy entropy and relative power from resting-state EEG**  
-   *Translational Psychiatry* (2025) · First Author · [https://doi.org/10.1038/s41398-025-03354-y](https://doi.org/10.1038/s41398-025-03354-y)
+   *Translational Psychiatry* (2025) · First Author · [DOI](https://doi.org/10.1038/s41398-025-03354-y) · [Code](https://github.com/hyeon-ho-hwang/eeg-mfe-rp-sz-bd)
 2. **EEG microstate and functional connectivity analyses for differentiating suicide attempt from suicidal ideation in major depressive disorder**  
-   *Journal of Psychiatry and Neuroscience* (2025) · Co-First Author · [https://doi.org/10.1139/jpn-25-0078](https://doi.org/10.1139/jpn-25-0078)
+   *Journal of Psychiatry and Neuroscience* (2025) · Co-First Author · [DOI](https://doi.org/10.1139/jpn-25-0078)
 3. **Machine learning–based differentiation of major depressive disorder and bipolar disorder using entropy-derived EEG biomarkers in drug-naïve patients**  
-   *CNS Spectrums* (2026) · First Author · [https://doi.org/10.1017/S1092852926100923](https://doi.org/10.1017/S1092852926100923)
+   *CNS Spectrums* (2026) · First Author · [DOI](https://doi.org/10.1017/S1092852926100923) · [Code](https://github.com/hyeon-ho-hwang/eeg-entropy-mdd-bd)
 4. **Machine learning-based prediction of bipolar II disorder conversion in major depressive disorder using spatiotemporal EEG analysis: a 3-year prospective cohort study**  
-   *International Journal of Bipolar Disorders* (2026) · First Author · [https://doi.org/10.1186/s40345-026-00448-4](https://doi.org/10.1186/s40345-026-00448-4)
+   *International Journal of Bipolar Disorders* (2026) · First Author · [DOI](https://doi.org/10.1186/s40345-026-00448-4) · [Code](https://github.com/hyeon-ho-hwang/eeg-stibs-bd2-conversion)
 5. **Comparative analysis of resting-state EEG-based multiscale entropy between schizophrenia and bipolar disorder**  
-   *Progress in Neuro-Psychopharmacology and Biological Psychiatry* (2024) · Co-First Author · [https://doi.org/10.1016/j.pnpbp.2024.111048](https://doi.org/10.1016/j.pnpbp.2024.111048)
+   *Progress in Neuro-Psychopharmacology and Biological Psychiatry* (2024) · Co-First Author · [DOI](https://doi.org/10.1016/j.pnpbp.2024.111048)
 
 > For the complete list of 8 Q1 peer-reviewed journal articles (4 sole first-author, 3 co-first-author, 1 co-author) and peer review records, see my [ORCID profile](https://orcid.org/0009-0006-3563-3782).
 
