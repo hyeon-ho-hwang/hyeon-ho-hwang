@@ -7,7 +7,7 @@
 
 ### Research Overview
 
-I am a Ph.D. candidate in the Integrated M.S.–Ph.D. Program in the Department of Human-Computer Interaction at Hanyang University, conducting research in the Digital Healthcare Laboratory. My work focuses on quantitative electroencephalography (EEG) signal processing, machine learning, and neurophysiological biomarkers for major depressive disorder, bipolar disorder, and schizophrenia, integrating nonlinear dynamics (multiscale, fuzzy, and permutation entropy; spatiotemporal information-based similarity), EEG microstate analysis, and functional brain network modeling.
+I am a Ph.D. candidate in the Integrated M.S.–Ph.D. Program in the Department of Human-Computer Interaction at Hanyang University, conducting research in the Digital Healthcare Laboratory. My work focuses on quantitative electroencephalography (EEG) signal processing, machine learning, and neurophysiological biomarkers for major depressive disorder, bipolar disorder, and schizophrenia, integrating nonlinear dynamics (multiscale sample entropy, multiscale fuzzy entropy, and permutation entropy; spatiotemporal information-based similarity), EEG microstate analysis, and functional brain network modeling.
 
 ### Research Focus & Computational Methods
 
@@ -21,7 +21,7 @@ I am a Ph.D. candidate in the Integrated M.S.–Ph.D. Program in the Department 
 |---|---|---|---|
 | [eeg-entropy-mdd-bd](https://github.com/hyeon-ho-hwang/eeg-entropy-mdd-bd) | *CNS Spectrums* (2026) · [DOI](https://doi.org/10.1017/S1092852926100923) | Band-scale MSE, cross-sample entropy, wild-bootstrap ANCOVA, and nested CV (MDD vs. BD) | `MATLAB`, `Python` |
 | [eeg-stibs-bd2-conversion](https://github.com/hyeon-ho-hwang/eeg-stibs-bd2-conversion) | *Int. J. Bipolar Disord.* (2026) · [DOI](https://doi.org/10.1186/s40345-026-00448-4) | Spatiotemporal EEG analysis (STIBS/braSTIBS) and repeated nested CV for bipolar II conversion in MDD | `MATLAB`, `Python` |
-| [eeg-microstate-unbiased-pli-nbs](https://github.com/hyeon-ho-hwang/eeg-microstate-unbiased-pli-nbs) | *Eur. Arch. Psychiatry Clin. Neurosci.* (2027, online 2026) · [DOI](https://doi.org/10.1007/s00406-026-02441-5) | Five-class resting-state EEG microstates, finite-sample-unbiased squared PLI, and permutation NBS (HC, MDD, BD, SZ) | `MATLAB` |
+| [eeg-microstate-unbiased-pli-nbs](https://github.com/hyeon-ho-hwang/eeg-microstate-unbiased-pli-nbs) | *Eur. Arch. Psychiatry Clin. Neurosci.* (2027, online 2026) · [DOI](https://doi.org/10.1007/s00406-026-02441-5) | Five-class resting-state EEG microstates, bias-corrected squared PLI with negative estimates set to zero, and permutation NBS (HC, MDD, BD, SZ) | `MATLAB` |
 | [eeg-gonogo-permutation-entropy](https://github.com/hyeon-ho-hwang/eeg-gonogo-permutation-entropy) | *Eur. Arch. Psychiatry Clin. Neurosci.* (2026) · [DOI](https://doi.org/10.1007/s00406-026-02217-x) | Task-evoked Go/No-Go multiscale permutation entropy and cluster-based permutation testing (SA vs. SI in MDD) | `MATLAB` |
 | [eeg-mfe-rp-sz-bd](https://github.com/hyeon-ho-hwang/eeg-mfe-rp-sz-bd) | *Translational Psychiatry* (2025) · [DOI](https://doi.org/10.1038/s41398-025-03354-y) | Multiscale fuzzy entropy, regional relative power, sinusoidal simulation, and nested leave-one-out cross-validation with Fisher ranking and a sigmoid SVM (SZ vs. BD) | `MATLAB`, `Python` |
 
